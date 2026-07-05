@@ -1,5 +1,12 @@
 # 💫 About Me:
-🔭 I’m currently working on on my skills to improve my DSA and Web Development <br>👯 I’m looking to collaborate on a development project as an intern or freelancer <br>🌱 I’m currently learning DSA in JAVA and Web Development <br>I am an engineering student at AMC Engineering College in Bengaluru<br>Interested in Software development and Game Development <br>Fun man who loves to play Games and code to relax <br>love to explore all the AI tools for my production improvement <br>
+🔭 Currently sharpening my skills in Data Structures & Algorithms (Java) and Web Development.
+🌱 Passionate about continuously learning and building impactful projects.
+👯 Open to collaborating on development projects as an intern or freelancer.
+🎓 Engineering student at AMC Engineering College, Bengaluru.
+💻 Enthusiastic about Software Development and Game Development.
+🎮 I enjoy gaming and coding as a way to relax and stay creative.
+🚀 Always exploring the latest AI tools to enhance productivity and streamline development workflows.
+
 
 
 ## 🌐 Socials:
@@ -15,7 +22,3 @@
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=PrathamR0505&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=tokyonight)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
