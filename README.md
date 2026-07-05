@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 💫 About Me: Hi I Am Pratham R
 🔭 Currently sharpening my skills in Data Structures & Algorithms (Java) and Web Development.
 🌱 Passionate about continuously learning and building impactful projects.
 👯 Open to collaborating on development projects as an intern or freelancer.
